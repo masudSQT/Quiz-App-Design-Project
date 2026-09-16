@@ -1,19 +1,39 @@
-# 🧠 Quiz App Design Project (SQL)
+# 🧩 Quiz App Design Project
 
-This project is a **Quiz Application Database Design** built using **SQL**.  
-It demonstrates how to design and manage a database system for a quiz or exam platform — including users, questions, answers, and scores.
+A quiz application interface designed to practice frontend
+development and interactive user interface concepts.
 
-## 🚀 Features
+## ✨ Features
 
-✅ Create tables for users, questions, and results  
-✅ Manage quiz data (questions, options, answers)  
-✅ Track user performance and scores  
-✅ SQL queries for inserting, updating, and retrieving data  
-✅ Well-structured database design suitable for web or desktop quiz apps  
+- 📝 Quiz questions
+- 🔘 Answer selection
+- 📊 Quiz interaction
+- 🎨 User-friendly interface
+- 📱 Responsive design
 
-## 🧠 Database Design Overview
+## 🛠️ Technologies
 
-**Main Tables:**
-- 'Users' — Stores user information (name, email, etc.)  
-- 'Questions' — Stores quiz questions, options, and correct answers  
-- 'Results' — Records quiz attempts, scores, and timestamps  
+- HTML5
+- CSS3
+- JavaScript
+
+## 🎯 Learning Objectives
+
+This project helped practice:
+
+- UI design
+- JavaScript
+- DOM manipulation
+- Event handling
+- Application logic
+- Interactive web development
+
+## 🚀 How to Run
+
+Open the main HTML file in a modern web browser.
+
+## 👨‍💻 Author
+
+**Md. Masud**
+
+GitHub: https://github.com/masudSQT
